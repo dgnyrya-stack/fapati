@@ -1,0 +1,20 @@
+throwPoint:
+double x = uniform();
+double y = uniform();
+N++;
+if (x*x+y*y <= 1) hits++;
+piEstimate = 4.0*hits/N;
+
+areaEvent:
+double x=uniform();
+double y=uniform();
+N++;
+if (y<=x*x) hits++;
+S=1.0*hits/N;
+
+variantEvent:
+double x=uniform();
+double y=uniform();
+N++;
+if (y <= x*x*x) hits++;
+S=1.0*hits/N;
